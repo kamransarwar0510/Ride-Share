@@ -1,13 +1,13 @@
 {
-  "name": "sharefare",
+  "name": "nextgen-ride-share",
   "version": "1.0.0",
-  "description": "A Vue.js web frontend for Ride Sharing App",
-  "author": "Noam Suissa",
+  "description": "A Premium Vue.js Web Interface for Ride Sharing & Fleet Management",
+  "author": "NextGen Systems",
   "private": true,
   "scripts": {
     "dev": "node build/dev-server.js",
     "serve": "vue-cli-service serve",
-     "build": "node build/build.js",
+    "build": "node build/build.js",
     "start": "node server.js",
     "e2e": "node test/e2e/runner.js",
     "test": "npm run e2e"

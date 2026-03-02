@@ -25,8 +25,8 @@ module.exports = {
     env: require('./dev.env'),
     port: 8087,
     host:  'localhost',//comment out 
-    //host:  'sharefare-web.herokuapp.com', //remove comment
-    backendHost: 'sharefare.herokuapp.com',
+    //host:  'nextgen-ride-share.app', //remove comment
+    backendHost: 'nextgen-api.app',
     backendPort: 80,
     autoOpenBrowser: true,
     assetsSubDirectory: 'static',

@@ -5,14 +5,14 @@
       <h1>Who we are</h1>
     </div>
     <ul>
-      <li><figure><img src="../assets/Paul.jpg"><figcaption>Paul Attara</figcaption></figure></li>
-      <li><figure><img src="../assets/Lucas.jpg"><figcaption>Lucas Bellido</figcaption></figure></li>
-      <li><figure><img src="../assets/Arielle.jpg"><figcaption>Arielle Lasry</figcaption></figure></li>
+      <li><figure><img src="../assets/logo.png" width="100"><figcaption>Lead Architect</figcaption></figure></li>
+      <li><figure><img src="../assets/logo.png" width="100"><figcaption>Senior Developer</figcaption></figure></li>
+      <li><figure><img src="../assets/logo.png" width="100"><figcaption>Frontend Engineering</figcaption></figure></li>
     </ul>
     <ul>
-      <li><figure><img src="../assets/Kamy.jpg"><figcaption>Kamy Moussavi</figcaption></figure></li>
-      <li><figure><img src="../assets/Eden.jpg"><figcaption>Eden Ovadia</figcaption></figure></li>
-      <li><figure><img src="../assets/Noam_copy.jpg"><figcaption>Noam Suissa</figcaption></figure></li>
+      <li><figure><img src="../assets/logo4.png" width="100"><figcaption>Logic Operations</figcaption></figure></li>
+      <li><figure><img src="../assets/logo4.png" width="100"><figcaption>Geospatial Data Specialist</figcaption></figure></li>
+      <li><figure><img src="../assets/logo4.png" width="100"><figcaption>Infrastructure Lead</figcaption></figure></li>
     </ul>
     <ul>
       <router-link to="/" id="back">Back to Home</router-link>
